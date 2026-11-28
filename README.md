@@ -2,7 +2,7 @@
 
 Projeto final de Front-end — Digital College. Loja virtual em React com três páginas: Home, Listagem de Produtos e Visualização do Produto.
 
-**Equipe:** _(coloque aqui o nome de todos os integrantes)_
+**Equipe:** Maria Fernanda Sousa Silva
 
 ## Tecnologias
 React 18, React Router DOM 6, Vite e CSS puro (cores e medidas conforme a documentação do projeto base).
